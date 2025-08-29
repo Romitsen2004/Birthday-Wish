@@ -83,7 +83,7 @@ p {
 .hearts span {
     position: absolute;
     font-size: 30px;
-    color: #ff3366;
+    color: #fa2a5e;
     animation: float 6s linear infinite;
 }
 @keyframes float {
